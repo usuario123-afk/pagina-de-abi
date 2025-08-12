@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PARA LA RAYADA III</title>
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    body {
+      background: linear-gradient(135deg, #6dd5ed 0%, #2193b0 100%);
+      font-family: 'Segoe UI', 'Arial', sans-serif;
+      color: #fff;
+    }
+    h1, h2, .footer-note {
+      text-shadow: 1px 2px 8px #1a4e6a77;
+    }
+    .reason-card:nth-child(1) .card-body { background: #f8b195; color: #111; }
+    .reason-card:nth-child(2) .card-body { background: #f67280; color: #111; }
+    .reason-card:nth-child(3) .card-body { background: #c06c84; color: #111; }
+    .reason-card:nth-child(4) .card-body { background: #6c5b7b; color: #111; }
+    .reason-card:nth-child(5) .card-body { background: #355c7d; color: #111; }
+    .reason-card:nth-child(6) .card-body { background: #99b898; color: #111; }
+    .reason-card:nth-child(7) .card-body { background: #f7cac9; color: #111; }
+    .reason-card:nth-child(8) .card-body { background: #92a8d1; color: #111; }
+    .reason-card .reason-number {
+      font-size: 2rem;
+      font-weight: bold;
+      background: #fff3;
+      border-radius: 50%;
+      width: 2.5rem;
+      height: 2.5rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #fff;
+      box-shadow: 0 2px 8px #0002;
+      margin-bottom: 0.5rem;
+    }
+    .reason-card .btn-primary {
+      background: #2193b0;
+      border: none;
+      font-weight: bold;
+      transition: background 0.2s;
+    }
+    .reason-card .btn-primary:hover {
+      background: #6dd5ed;
+      color: #2193b0;
+    }
+    .reason-info {
+      color: #111 !important;
+    }
+    .special .card-body {
+      background: #fff;
+      color: #111;
+      font-size: 1.3rem;
+      font-weight: bold;
+      border-radius: 1rem;
+      box-shadow: 0 2px 16px #2193b055;
+    }
+    .footer-note {
+      color: #111;
+      font-style: italic;
+      text-shadow: 1px 1px 6px #2193b0aa;
+    }
+    .card {
+      border: none;
+      border-radius: 1rem;
+      box-shadow: 0 2px 16px #2193b055;
+    }
+    .reason-card img {
+      border: 4px solid #fff;
+      border-radius: 1rem;
+      box-shadow: 0 4px 16px #2193b088, 0 0 0 6px #6dd5ed55;
+      margin-bottom: 0.5rem;
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+    .reason-card img:hover {
+      transform: scale(1.05) rotate(-2deg);
+      box-shadow: 0 8px 32px #2193b0aa, 0 0 0 8px #6dd5ed88;
+    }
+    .reason-card-img-heart {
+      position: absolute;
+      top: -16px;
+      right: -16px;
+      font-size: 2rem;
+      z-index: 3;
+      pointer-events: none;
+      filter: drop-shadow(0 2px 6px #fff8);
+    }
+    .reason-card-img-wrapper {
+      position: relative;
+      display: inline-block;
+      padding-top: 0.5rem;
+    }
+  </style>
+  <link href="styles.css" rel="stylesheet">
+</head>
+<body class="bg-dark">
+  <div class="container py-4">
+    <header class="text-center mb-4">
+      <h1 class="text-white fw-bold"><span>😜</span> PARA LA RAYADA III <span>😜</span></h1>
+      <div class="text-white mb-2">(las razones...)</div>
+      <h2 class="text-pink">para: ABI ❤️</h2>
+    </header>
+    <div class="row justify-content-center">
+      <div class="col-md-8">
+        <div class="reasons-list">
+          <!-- Reason Cards -->
+          <div class="card reason-card mb-3">
+            <div class="card-body">
+              <div class="d-flex align-items-center flex-column flex-md-row align-items-md-center">
+                <span class="reason-number me-3">1</span>
+                <div>
+                  <span>Porque me ayudas sin darte cuenta</span>
+                  <button class="btn btn-sm btn-primary ms-2" type="button" data-bs-toggle="collapse" data-bs-target="#collapseReason1" aria-expanded="false" aria-controls="collapseReason1">Ver más</button>
+                </div>
+              </div>
+              <div class="collapse mt-2" id="collapseReason1">
+                <div class="reason-card-img-wrapper">
+                  <span class="reason-card-img-heart">❤️</span>
+                  <img src="img/Screenshot_20250811_153052_Gallery.jpg" alt="Foto 1" class="img-fluid rounded mb-2" style="max-width: 120px;">
+                </div>
+                <div class="reason-info text-secondary small">A veces, con solo una palabra o un gesto tuyo, logras alegrar mi día sin saberlo.</div>
+              </div>
+            </div>
+          </div>
+          <div class="card reason-card mb-3">
+            <div class="card-body">
+              <div class="d-flex align-items-center flex-column flex-md-row align-items-md-center">
+                <span class="reason-number me-3">2</span>
+                <div>
+                  <span>Porque puedo ser yo</span>
+                  <button class="btn btn-sm btn-primary ms-2" type="button" data-bs-toggle="collapse" data-bs-target="#collapseReason2" aria-expanded="false" aria-controls="collapseReason2">Ver más</button>
+                </div>
+              </div>
+              <div class="collapse mt-2" id="collapseReason2">
+                <div class="reason-card-img-wrapper">
+                  <span class="reason-card-img-heart">❤️</span>
+                  <img src="img/Screenshot_20250811_153056_Gallery.jpg" alt="Foto 2" class="img-fluid rounded mb-2" style="max-width: 120px;">
+                </div>
+                <div class="reason-info text-secondary small">Contigo no tengo que fingir, puedo mostrarme tal como soy y sentirme aceptado.</div>
+              </div>
+            </div>
+          </div>
+          <div class="card reason-card mb-3">
+            <div class="card-body">
+              <div class="d-flex align-items-center flex-column flex-md-row align-items-md-center">
+                <span class="reason-number me-3">3</span>
+                <div>
+                  <span>Porque me encanta tu forma de ser</span>
+                  <button class="btn btn-sm btn-primary ms-2" type="button" data-bs-toggle="collapse" data-bs-target="#collapseReason3" aria-expanded="false" aria-controls="collapseReason3">Ver más</button>
+                </div>
+              </div>
+              <div class="collapse mt-2" id="collapseReason3">
+                <div class="reason-card-img-wrapper">
+                  <span class="reason-card-img-heart">❤️</span>
+                  <img src="img/Screenshot_20250811_153103_Gallery.jpg" alt="Foto 3" class="img-fluid rounded mb-2" style="max-width: 120px;">
+                </div>
+                <div class="reason-info text-secondary small">siempre me sacas una sonrisa , adoro como eres.</div>
+              </div>
+            </div>
+          </div>
+          <div class="card reason-card mb-3">
+            <div class="card-body">
+              <div class="d-flex align-items-center flex-column flex-md-row align-items-md-center">
+                <span class="reason-number me-3">4</span>
+                <div>
+                  <span>Porque tienes un gran corazón (ejemplo: tu jugando con un niño en la movilidad)</span>
+                  <button class="btn btn-sm btn-primary ms-2" type="button" data-bs-toggle="collapse" data-bs-target="#collapseReason4" aria-expanded="false" aria-controls="collapseReason4">Ver más</button>
+                </div>
+              </div>
+              <div class="collapse mt-2" id="collapseReason4">
+                <div class="reason-card-img-wrapper">
+                  <span class="reason-card-img-heart">❤️</span>
+                  <img src="img/Screenshot_20250811_153107_Gallery.jpg" alt="Foto 4" class="img-fluid rounded mb-2" style="max-width: 120px;">
+                </div>
+                <div class="reason-info text-secondary small">Tu forma de ver las cosas, ayudar y tener empatía son cosas que te hacen una gran persona.</div>
+              </div>
+            </div>
+          </div>
+          <div class="card reason-card mb-3">
+            <div class="card-body">
+              <div class="d-flex align-items-center flex-column flex-md-row align-items-md-center">
+                <span class="reason-number me-3">5</span>
+                <div>
+                  <span>Porque me encanta que compartas tus cosas (tus fotos randoms dijo)</span>
+                  <button class="btn btn-sm btn-primary ms-2" type="button" data-bs-toggle="collapse" data-bs-target="#collapseReason5" aria-expanded="false" aria-controls="collapseReason5">Ver más</button>
+                </div>
+              </div>
+              <div class="collapse mt-2" id="collapseReason5">
+                <div class="reason-card-img-wrapper">
+                  <span class="reason-card-img-heart">❤️</span>
+                  <img src="img/Screenshot_20250811_153110_Gallery.jpg" alt="Foto 5" class="img-fluid rounded mb-2" style="max-width: 120px;">
+                </div>
+                <div class="reason-info text-secondary small">Tus fotos son las mejores, me hacen sentir parte de ti.</div>
+              </div>
+            </div>
+          </div>
+          <div class="card reason-card mb-3">
+            <div class="card-body">
+              <div class="d-flex align-items-center flex-column flex-md-row align-items-md-center">
+                <span class="reason-number me-3">6</span>
+                <div>
+                  <span>Escuchas buena música (Duki siempre dices)</span>
+                  <button class="btn btn-sm btn-primary ms-2" type="button" data-bs-toggle="collapse" data-bs-target="#collapseReason6" aria-expanded="false" aria-controls="collapseReason6">Ver más</button>
+                </div>
+              </div>
+              <div class="collapse mt-2" id="collapseReason6">
+                <div class="reason-card-img-wrapper">
+                  <span class="reason-card-img-heart">❤️</span>
+                  <img src="img/Screenshot_20250811_153113_Gallery.jpg" alt="Foto 6" class="img-fluid rounded mb-2" style="max-width: 120px;">
+                </div>
+                <div class="reason-info text-secondary small">Gracias a ti he descubierto canciones y artistas que ahora me encantan.</div>
+              </div>
+            </div>
+          </div>
+          <div class="card reason-card mb-3">
+            <div class="card-body">
+              <div class="d-flex align-items-center flex-column flex-md-row align-items-md-center">
+                <span class="reason-number me-3">7</span>
+                <div>
+                  <span>Porque eres única y diferente</span>
+                  <button class="btn btn-sm btn-primary ms-2" type="button" data-bs-toggle="collapse" data-bs-target="#collapseReason7" aria-expanded="false" aria-controls="collapseReason7">Ver más</button>
+                </div>
+              </div>
+              <div class="collapse mt-2" id="collapseReason7">
+                <div class="reason-card-img-wrapper">
+                  <span class="reason-card-img-heart">❤️</span>
+                  <img src="img/Screenshot_20250811_153116_Gallery.jpg" alt="Foto 7" class="img-fluid rounded mb-2" style="max-width: 120px;">
+                </div>
+                <div class="reason-info text-secondary small">No hay nadie como tú, y eso te hace aún más especial para mí.</div>
+              </div>
+            </div>
+          </div>
+          <div class="card reason-card mb-3">
+            <div class="card-body">
+              <div class="d-flex align-items-center flex-column flex-md-row align-items-md-center">
+                <span class="reason-number me-3">8</span>
+                <div>
+                  <span>Porque compartimos algunos gustos</span>
+                  <button class="btn btn-sm btn-primary ms-2" type="button" data-bs-toggle="collapse" data-bs-target="#collapseReason8" aria-expanded="false" aria-controls="collapseReason8">Ver más</button>
+                </div>
+              </div>
+              <div class="collapse mt-2" id="collapseReason8">
+                <div class="reason-card-img-wrapper">
+                  <span class="reason-card-img-heart">❤️</span>
+                  <img src="img/Screenshot_20250811_153119_Gallery.jpg" alt="Foto 8" class="img-fluid rounded mb-2" style="max-width: 120px;">
+                </div>
+                <div class="reason-info text-secondary small">Compartir momentos contigo hace que todo sea más especial.</div>
+              </div>
+            </div>
+          </div>
+          <div class="card reason-card special mb-3">
+            <div class="card-body text-center">
+              <span>SIMPLEMENTE GRACIAS POR ESTAR.</span>
+            </div>
+          </div>
+        </div>
+        <footer class="text-end mt-4">
+          <span class="footer-note">Solo espero que te guste❤️</span>
+        </footer>
+      </div>
+    </div>
+  </div>
+  <!-- Bootstrap JS (opcional, solo si usas componentes interactivos) -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
+
